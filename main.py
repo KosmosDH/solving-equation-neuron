@@ -13,7 +13,7 @@ y = np.array([value**2 - value - 2 for value in t], dtype=float)
 
 w = rng.random(size=2)
 b = np.random.randn()
-
+# //
 learning_rate = 0.01
 
 for i in range(5000):
